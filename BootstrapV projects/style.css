@@ -1,0 +1,31 @@
+#boxes .card{
+    min-height: 270px;
+}
+body::before{
+display: block;
+content: '';
+height: 72px;
+}
+
+#instructors img{
+width: 200px;
+background-color: burlywood;
+/* border-radius: 50%; */
+height: 30vh;
+}
+/* breakPoint at medium */
+@media (min-width:768px) {
+    .news-input{
+        width: 50%;
+    }
+}
+nav{
+    /* z-index: 99; */
+}
+.container #work img{
+    height: 10vh;
+    width: 70%;
+}
+@media (max-width:770px) {
+    
+}
